@@ -1,0 +1,1 @@
+const BASE_URL = "http://iatech-deploy-production.up.railway.app"
